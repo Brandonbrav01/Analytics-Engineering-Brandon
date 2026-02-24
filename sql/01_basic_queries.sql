@@ -1,3 +1,3 @@
 -- 01_Basic_queries.sql
 
-Select 1;
+Select 2;
