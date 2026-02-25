@@ -1,4 +1,9 @@
--- 01_Basic_queries.sql
+-- ============================================
+-- FILE: 01_sql_fundamentals_session1.sql
+-- TOPIC: BASIC QUERIES AND INTRODUCTION TO SQL
+-- AUTHOR: Brandon B
+-- ============================================
+
 
 Select 2;
 -- Busca el valor dado "2" y lo muestra en una columna con un nombre aleatorio
